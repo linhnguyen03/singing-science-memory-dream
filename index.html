@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Speaking Part 1 — Study Guide Q2 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f8f7f4;
+    --card: #ffffff;
+    --border: #e5e2d9;
+    --text: #1c1917;
+    --muted: #78716c;
+    --singing: #7c3aed;
+    --singing-light: #f5f3ff;
+    --singing-mid: #ddd6fe;
+    --science: #0369a1;
+    --science-light: #f0f9ff;
+    --science-mid: #bae6fd;
+    --memory: #0f766e;
+    --memory-light: #f0fdfa;
+    --memory-mid: #99f6e4;
+    --dream: #b45309;
+    --dream-light: #fffbeb;
+    --dream-mid: #fde68a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+  /* NAV */
+  nav { position: sticky; top: 0; z-index: 100; background: rgba(248,247,244,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; display: flex; align-items: center; gap: 0; }
+  nav a { font-size: 13px; font-weight: 500; color: var(--muted); text-decoration: none; padding: 14px 16px; border-bottom: 2px solid transparent; transition: all .2s; white-space: nowrap; }
+  nav a:hover, nav a.active { color: var(--text); border-bottom-color: var(--text); }
+  .nav-brand { font-family: 'Lora', serif; font-size: 15px; font-weight: 600; color: var(--text); margin-right: auto; padding: 14px 0; }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #1a1a2e 0%, #0f4c75 60%, #1a3a5c 100%); color: white; padding: 64px 2rem 56px; text-align: center; }
+  .hero-tag { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2); border-radius: 20px; padding: 4px 14px; margin-bottom: 20px; color: #bae6fd; }
+  .hero h1 { font-family: 'Lora', serif; font-size: clamp(28px, 5vw, 44px); font-weight: 600; line-height: 1.2; margin-bottom: 12px; }
+  .hero p { font-size: 16px; color: rgba(255,255,255,.65); max-width: 560px; margin: 0 auto 28px; line-height: 1.65; }
+  .hero-chips { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  .hero-chip { font-size: 13px; padding: 6px 16px; border-radius: 20px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); color: white; }
+
+  /* WRAPPER */
+  .wrapper { max-width: 900px; margin: 0 auto; padding: 40px 1.5rem 80px; }
+
+  /* TOPIC SECTION */
+  .topic-section { margin-bottom: 56px; scroll-margin-top: 60px; }
+  .topic-header { border-radius: 12px 12px 0 0; padding: 20px 24px; display: flex; align-items: center; gap: 14px; }
+  .topic-icon { font-size: 28px; }
+  .topic-header h2 { font-family: 'Lora', serif; font-size: 22px; font-weight: 600; color: white; }
+  .topic-header p { font-size: 13px; color: rgba(255,255,255,.7); margin-top: 2px; }
+  .topic-body { background: var(--card); border: 1px solid var(--border); border-top: none; border-radius: 0 0 12px 12px; }
+
+  /* SINGING colors */
+  #singing .topic-header { background: linear-gradient(135deg, #7c3aed, #5b21b6); }
+  #singing .vocab-tag { background: var(--singing-light); color: var(--singing); border-color: var(--singing-mid); }
+  #singing .q-num { background: var(--singing-light); color: var(--singing); }
+  #singing details summary { border-left: 3px solid var(--singing); }
+  #singing details[open] summary { background: var(--singing-light); }
+  #singing .answer-body { border-left: 3px solid var(--singing); background: var(--singing-light); }
+  #singing .band-badge { background: var(--singing); }
+
+  /* SCIENCE colors */
+  #science .topic-header { background: linear-gradient(135deg, #0369a1, #075985); }
+  #science .vocab-tag { background: var(--science-light); color: var(--science); border-color: var(--science-mid); }
+  #science .q-num { background: var(--science-light); color: var(--science); }
+  #science details summary { border-left: 3px solid var(--science); }
+  #science details[open] summary { background: var(--science-light); }
+  #science .answer-body { border-left: 3px solid var(--science); background: var(--science-light); }
+  #science .band-badge { background: var(--science); }
+
+  /* MEMORY colors */
+  #memory .topic-header { background: linear-gradient(135deg, #0f766e, #0d5c56); }
+  #memory .vocab-tag { background: var(--memory-light); color: var(--memory); border-color: var(--memory-mid); }
+  #memory .q-num { background: var(--memory-light); color: var(--memory); }
+  #memory details summary { border-left: 3px solid var(--memory); }
+  #memory details[open] summary { background: var(--memory-light); }
+  #memory .answer-body { border-left: 3px solid var(--memory); background: var(--memory-light); }
+  #memory .band-badge { background: var(--memory); }
+
+  /* DREAM colors */
+  #dream .topic-header { background: linear-gradient(135deg, #b45309, #92400e); }
+  #dream .vocab-tag { background: var(--dream-light); color: var(--dream); border-color: var(--dream-mid); }
+  #dream .q-num { background: var(--dream-light); color: var(--dream); }
+  #dream details summary { border-left: 3px solid var(--dream); }
+  #dream details[open] summary { background: var(--dream-light); }
+  #dream .answer-body { border-left: 3px solid var(--dream); background: var(--dream-light); }
+  #dream .band-badge { background: var(--dream); }
+
+  /* VOCAB SECTION */
+  .vocab-section { padding: 20px 24px; border-bottom: 1px solid var(--border); }
+  .section-label { font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+  .vocab-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .vocab-tag { font-size: 12px; font-weight: 500; padding: 5px 12px; border-radius: 20px; border: 1px solid; cursor: default; transition: opacity .15s; }
+  .vocab-tag:hover { opacity: .75; }
+
+  /* QA SECTION */
+  .qa-section { padding: 20px 24px; }
+  details { margin-bottom: 10px; border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+  details summary { list-style: none; cursor: pointer; padding: 13px 16px; display: flex; align-items: flex-start; gap: 12px; font-size: 14px; font-weight: 400; color: var(--text); background: var(--card); user-select: none; transition: background .15s; }
+  details summary::-webkit-details-marker { display: none; }
+  details summary:hover { background: #fafaf9; }
+  .q-num { min-width: 26px; height: 26px; border-radius: 50%; font-size: 11px; font-weight: 600; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .q-text { flex: 1; line-height: 1.5; }
+  .chevron { margin-left: auto; font-size: 14px; color: var(--muted); transition: transform .2s; flex-shrink: 0; margin-top: 3px; }
+  details[open] .chevron { transform: rotate(180deg); }
+  .answer-body { padding: 14px 16px 14px 20px; margin: 0 16px 14px; border-radius: 0 6px 6px 0; }
+  .band-badge { display: inline-block; font-size: 10px; font-weight: 600; color: white; padding: 2px 8px; border-radius: 10px; margin-bottom: 8px; letter-spacing: .05em; }
+  .answer-text { font-size: 14px; line-height: 1.75; color: #292524; }
+  .answer-text mark { background: rgba(255,255,255,.8); padding: 0 2px; border-radius: 3px; font-weight: 500; font-style: normal; }
+
+  /* EXPAND ALL */
+  .expand-bar { display: flex; justify-content: flex-end; padding: 0 0 12px; }
+  .expand-btn { font-size: 12px; color: var(--muted); background: none; border: 1px solid var(--border); border-radius: 6px; padding: 5px 12px; cursor: pointer; font-family: 'DM Sans', sans-serif; }
+  .expand-btn:hover { background: var(--card); color: var(--text); }
+
+  /* TIPS BOX */
+  .tips-box { background: #1a1a2e; color: white; border-radius: 12px; padding: 28px 28px; margin-bottom: 48px; }
+  .tips-box h3 { font-family: 'Lora', serif; font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #bae6fd; }
+  .tips-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .tip-item { font-size: 13px; line-height: 1.65; color: rgba(255,255,255,.75); padding-left: 16px; border-left: 2px solid rgba(255,255,255,.2); }
+  .tip-item strong { color: white; display: block; margin-bottom: 4px; }
+
+  /* FOOTER */
+  footer { text-align: center; padding: 24px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">IELTS Speaking Part 1</span>
+  <a href="#singing" class="active">🎵 Singing</a>
+  <a href="#science">🔬 Science</a>
+  <a href="#memory">🧠 Memory</a>
+  <a href="#dream">🌟 Dream</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag">Q2 2026 Forecast Topics</div>
+  <h1>IELTS Speaking Part 1<br>Study Guide</h1>
+  <p>Key vocabulary, collocations, and collapsible Band 7 model answers for every question.</p>
+  <div class="hero-chips">
+    <span class="hero-chip">🎵 Singing · 14 questions</span>
+    <span class="hero-chip">🔬 Science · 13 questions</span>
+    <span class="hero-chip">🧠 Memory · 10 questions</span>
+    <span class="hero-chip">🌟 Dream &amp; Ambition · 7 questions</span>
+  </div>
+</div>
+
+<div class="wrapper">
+
+  <!-- BAND 7 TIPS -->
+  <div class="tips-box">
+    <h3>How to score Band 7 in Part 1</h3>
+    <div class="tips-grid">
+      <div class="tip-item"><strong>Extend every answer</strong>Give 2–4 sentences: a direct answer + a reason + a personal example.</div>
+      <div class="tip-item"><strong>Use topic collocations</strong>Replace basic words (good, like, nice) with the vocabulary highlighted in each section.</div>
+      <div class="tip-item"><strong>Sound authentic</strong>Add hedges like "I'd say", "to be honest", "I suppose" to avoid memorised scripts.</div>
+      <div class="tip-item"><strong>Mix your tenses</strong>Use present simple, past habits (used to), and conditionals to show grammar range.</div>
+    </div>
+  </div>
+
+  <!-- ── SINGING ─────────────────────────────────────────────────────── -->
+  <div class="topic-section" id="singing">
+    <div class="topic-header">
+      <div class="topic-icon">🎵</div>
+      <div>
+        <h2>Singing</h2>
+        <p>14 questions · Key vocabulary + Band 7 model answers</p>
+      </div>
+    </div>
+    <div class="topic-body">
+      <div class="vocab-section">
+        <div class="section-label">Key Vocabulary &amp; Collocations</div>
+        <div class="vocab-grid">
+          <span class="vocab-tag">sing along</span>
+          <span class="vocab-tag">in tune / out of tune</span>
+          <span class="vocab-tag">hit the high notes</span>
+          <span class="vocab-tag">pitch-perfect</span>
+          <span class="vocab-tag">vocal range</span>
+          <span class="vocab-tag">hum a tune</span>
+          <span class="vocab-tag">belt out a song</span>
+          <span class="vocab-tag">tone-deaf</span>
+          <span class="vocab-tag">lift one's spirits</span>
+          <span class="vocab-tag">musical ear</span>
+          <span class="vocab-tag">take vocal lessons</span>
+          <span class="vocab-tag">karaoke night</span>
+          <span class="vocab-tag">choir</span>
+          <span class="vocab-tag">perform live</span>
+          <span class="vocab-tag">emotionally expressive</span>
+        </div>
+      </div>
+      <div class="qa-section">
+        <div class="section-label">Questions &amp; Band 7 Model Answers <span style="font-weight:300;text-transform:none;letter-spacing:0">(click to expand)</span></div>
+        <div class="expand-bar"><button class="expand-btn" onclick="toggleAll('singing')">Expand all</button></div>
+
+        <details><summary><span class="q-num">1</span><span class="q-text">Do you like singing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, quite a lot actually. I wouldn't say I have a <mark>pitch-perfect</mark> voice by any means, but singing is something I genuinely enjoy for the way it <mark>lifts my spirits</mark>. I tend to <mark>hum a tune</mark> around the house or <mark>sing along</mark> to whatever is playing in my earphones. It's less about performance and more about how it makes me feel.</p></div></details>
+
+        <details><summary><span class="q-num">2</span><span class="q-text">Does your school teach you to sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">We had music classes at school, though I wouldn't say singing was taught very seriously. We mostly learned the basics of staying <mark>in tune</mark> and sang simple songs as a group — almost like a <mark>choir</mark> exercise. There was very little focus on <mark>vocal range</mark> or technique. I think a dedicated music school would have taken it much further.</p></div></details>
+
+        <details><summary><span class="q-num">3</span><span class="q-text">Do many people in Vietnam know how to sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I think singing is genuinely part of Vietnamese culture — karaoke is enormously popular, and most people feel comfortable <mark>belting out a song</mark> at social gatherings. Whether they sing <mark>in tune</mark> is another matter, but there's very little self-consciousness about it, which I actually find refreshing. Compared to some cultures where people are quite reserved about singing, Vietnamese people tend to embrace it enthusiastically.</p></div></details>
+
+        <details><summary><span class="q-num">4</span><span class="q-text">Did you enjoy singing when you were younger?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I did, yes. When I was a child I used to <mark>sing along</mark> to everything — cartoons, pop songs, anything really. I didn't worry at all about whether I was <mark>in tune</mark> or not. As I got older I became more self-conscious, which I suppose is a shame. I have a much fonder memory of singing as a carefree activity back then.</p></div></details>
+
+        <details><summary><span class="q-num">5</span><span class="q-text">Have you ever learnt how to sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Not formally, no. I've never <mark>taken vocal lessons</mark> or had any structured training. Everything I know about singing comes from simply listening carefully and trying to imitate singers I admire. I think having a <mark>musical ear</mark> helps a great deal, even without formal instruction. If I had more time, I'd genuinely consider joining a class to improve my <mark>vocal range</mark>.</p></div></details>
+
+        <details><summary><span class="q-num">6</span><span class="q-text">Who do you want to sing for?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Honestly, I'd love to sing for my family one day — perhaps at a celebration like a wedding or birthday. There's something deeply meaningful about <mark>performing live</mark> for people you care about rather than a crowd of strangers. I'm not nearly confident enough to sing in public, but in an intimate setting with loved ones, I think I could find the courage.</p></div></details>
+
+        <details><summary><span class="q-num">7</span><span class="q-text">Do you think singing can bring happiness to people?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Absolutely — I think it's one of the most powerful mood boosters there is. Whether you're listening or actually singing yourself, music has this remarkable ability to <mark>lift people's spirits</mark> almost instantly. There's research suggesting that group singing in particular releases endorphins and reduces stress. I've never met someone who felt worse after a good sing-along.</p></div></details>
+
+        <details><summary><span class="q-num">8</span><span class="q-text">Do you often sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Fairly often, I'd say — though mostly in private. I <mark>hum a tune</mark> or quietly <mark>sing along</mark> when I'm cooking, exercising, or commuting with headphones in. I rarely do it around other people because I'm not confident about how I sound, but when I'm alone, it comes quite naturally to me.</p></div></details>
+
+        <details><summary><span class="q-num">9</span><span class="q-text">When do you like to sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I tend to sing the most in the shower in the mornings — there's something about that acoustic echo that makes everyone sound better! I also find myself <mark>singing along</mark> in the car, especially on longer drives. Those feel like private, pressure-free moments where I can just enjoy it without worrying about being <mark>in tune</mark>.</p></div></details>
+
+        <details><summary><span class="q-num">10</span><span class="q-text">What kinds of music do you like to sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I tend to gravitate toward pop and ballads — songs with clear melodies that don't require too wide a <mark>vocal range</mark>. I enjoy singing slower songs because I can focus on being <mark>emotionally expressive</mark> rather than technically perfect. Fast rap songs or anything that demands <mark>hitting the high notes</mark> consistently are a bit beyond me, though I'll still attempt them in private!</p></div></details>
+
+        <details><summary><span class="q-num">11</span><span class="q-text">Will you sing in the car?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, definitely — the car is one of my favourite places to sing. With the windows up and good speakers, it genuinely feels like your own private concert. I'll often <mark>belt out a song</mark> completely uninhibited if I'm driving alone. It's a great way to decompress after a long day. I think most people are secret car singers, if they're honest!</p></div></details>
+
+        <details><summary><span class="q-num">12</span><span class="q-text">Do you like listening to other people sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Very much so. Listening to a skilled vocalist is one of my greatest pleasures — I'm always impressed by people who can <mark>hit the high notes</mark> effortlessly or who are remarkably <mark>emotionally expressive</mark> through their voice. I also enjoy watching amateur singers at <mark>karaoke nights</mark>, not to judge them, but because there's something joyful about people singing without inhibition.</p></div></details>
+
+        <details><summary><span class="q-num">13</span><span class="q-text">How well did you sing?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Honestly, I'd say I'm fairly average. I can usually stay <mark>in tune</mark> with familiar songs and I have a decent sense of rhythm, but I'm nowhere near <mark>pitch-perfect</mark>. I lack the <mark>vocal range</mark> for more demanding songs, and I'd say my biggest weakness is confidence rather than actual ability. I probably sing better than I think I do, but I've never been formally assessed.</p></div></details>
+
+        <details><summary><span class="q-num">14</span><span class="q-text">Did you take music lessons?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I took basic music classes at school, but I never <mark>took dedicated vocal lessons</mark> outside of that. My school lessons were more about music theory and group singing rather than individual technique. I did briefly learn to play the keyboard, which helped me understand melody and harmony better, and I think that indirectly improved how I hear and reproduce pitches when I sing.</p></div></details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SCIENCE ─────────────────────────────────────────────────────── -->
+  <div class="topic-section" id="science">
+    <div class="topic-header">
+      <div class="topic-icon">🔬</div>
+      <div>
+        <h2>Science</h2>
+        <p>13 questions · Key vocabulary + Band 7 model answers</p>
+      </div>
+    </div>
+    <div class="topic-body">
+      <div class="vocab-section">
+        <div class="section-label">Key Vocabulary &amp; Collocations</div>
+        <div class="vocab-grid">
+          <span class="vocab-tag">scientific breakthrough</span>
+          <span class="vocab-tag">conduct experiments</span>
+          <span class="vocab-tag">empirical evidence</span>
+          <span class="vocab-tag">groundbreaking research</span>
+          <span class="vocab-tag">cutting-edge technology</span>
+          <span class="vocab-tag">applied science</span>
+          <span class="vocab-tag">scientific literacy</span>
+          <span class="vocab-tag">spark curiosity</span>
+          <span class="vocab-tag">hands-on experiment</span>
+          <span class="vocab-tag">data-driven</span>
+          <span class="vocab-tag">fascinated by</span>
+          <span class="vocab-tag">renewable energy</span>
+          <span class="vocab-tag">critical thinking</span>
+        </div>
+      </div>
+      <div class="qa-section">
+        <div class="section-label">Questions &amp; Band 7 Model Answers</div>
+        <div class="expand-bar"><button class="expand-btn" onclick="toggleAll('science')">Expand all</button></div>
+
+        <details><summary><span class="q-num">1</span><span class="q-text">Did you like studying science when you were at school? Why/Why not?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I had a mixed relationship with it, to be honest. I was <mark>fascinated by</mark> biology and anything involving the natural world, but chemistry and physics felt quite abstract and difficult to connect to real life. The <mark>hands-on experiments</mark> we did in the lab were always the highlight — they made concepts click in a way that textbooks couldn't quite manage.</p></div></details>
+
+        <details><summary><span class="q-num">2</span><span class="q-text">What do you remember about your science teachers at school?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">My most memorable science teacher had this infectious enthusiasm for the subject that genuinely <mark>sparked curiosity</mark> in the class. She made even complex ideas feel exciting rather than intimidating. On the other hand, I also had a teacher who was very dry and focused entirely on rote memorisation, which made the subject feel much less engaging. The contrast was quite striking, actually.</p></div></details>
+
+        <details><summary><span class="q-num">3</span><span class="q-text">How interested are you in science now? Why/Why not?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I'd say my interest has grown quite a bit since leaving school, ironically. I follow science news fairly closely — especially developments in medicine and technology — and I find <mark>groundbreaking research</mark> genuinely exciting to read about. I think once you're learning voluntarily rather than for an exam, the subject becomes much more enjoyable.</p></div></details>
+
+        <details><summary><span class="q-num">4</span><span class="q-text">What do you think has been an important recent scientific development? Why?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I'd point to the rapid development of AI-powered medical diagnostics as one of the most significant recent <mark>scientific breakthroughs</mark>. The ability to detect diseases like cancer earlier through machine learning has enormous potential to save lives. It's a perfect example of <mark>cutting-edge technology</mark> being applied in ways that directly improve human wellbeing, which I find very compelling.</p></div></details>
+
+        <details><summary><span class="q-num">5</span><span class="q-text">When did you start to learn science?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Formally, I started learning science around primary school age — basic biology and simple experiments at first. But I think my genuine curiosity about the natural world started even earlier, just from observing things around me and asking questions. I remember being fascinated by insects and weather patterns as a young child, which is probably the earliest form of scientific thinking.</p></div></details>
+
+        <details><summary><span class="q-num">6</span><span class="q-text">What is your favourite science subject?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Biology, without a doubt. I've always been captivated by how living systems work — from the complexity of human cells to ecosystems. It feels more relatable than physics or chemistry because you can see it in your own body and the world around you. Genetics in particular is an area I find endlessly fascinating, especially with all the recent <mark>groundbreaking research</mark> happening in that field.</p></div></details>
+
+        <details><summary><span class="q-num">7</span><span class="q-text">Is there any technology that you think is helpful in daily life?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Smartphones are the obvious answer, but I think translation apps deserve more credit than they get. They've made it possible for people to communicate across language barriers instantly, which has real social value. On a broader level, <mark>renewable energy</mark> technology like solar panels is transforming how people power their homes sustainably. That feels like one of the most impactful technological developments of our time.</p></div></details>
+
+        <details><summary><span class="q-num">8</span><span class="q-text">Do you think science classes are important?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Very much so. Beyond the content itself, science teaches you <mark>critical thinking</mark> and how to evaluate <mark>empirical evidence</mark> — skills that are valuable in every aspect of life. In an era of misinformation, <mark>scientific literacy</mark> is arguably more important than ever. People who understand how evidence is gathered and tested are much better equipped to make informed decisions.</p></div></details>
+
+        <details><summary><span class="q-num">9</span><span class="q-text">Did you study science when you were at primary or elementary school?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, though it was quite basic — mostly nature study and simple observations rather than anything formal. We'd do things like grow plants and observe the life cycle, or learn about the seasons. It wasn't particularly rigorous, but looking back, those early <mark>hands-on experiments</mark> probably did more to <mark>spark curiosity</mark> than many later lessons did.</p></div></details>
+
+        <details><summary><span class="q-num">10</span><span class="q-text">Do you think everyone should study science at school?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, I think a basic foundation in science should be universal. You don't need to go into a scientific career to benefit from understanding how vaccines work, why climate change is happening, or how to read a study critically. <mark>Scientific literacy</mark> is essentially a life skill at this point. The issue is making it engaging enough that students actually absorb it.</p></div></details>
+
+        <details><summary><span class="q-num">11</span><span class="q-text">How does knowing about science help you in your everyday life?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">More than I probably realise. It helps me evaluate health information sensibly — knowing to look for actual <mark>empirical evidence</mark> rather than anecdotes. It also helps me make more rational decisions generally, because science teaches you to look for cause and effect rather than jumping to conclusions. Even something as simple as cooking involves chemistry when you think about it.</p></div></details>
+
+        <details><summary><span class="q-num">12</span><span class="q-text">Did you learn much about science at school?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">A reasonable amount, yes. We covered all the core subjects — biology, chemistry, and physics — up to a fairly solid level. However, I feel like the emphasis was very much on passing exams rather than understanding how science actually works as a process. The <mark>critical thinking</mark> and enquiry side of science — how you <mark>conduct experiments</mark> and question assumptions — got much less attention than I'd have liked.</p></div></details>
+
+        <details><summary><span class="q-num">13</span><span class="q-text">How do you learn about science in daily life?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Mostly through podcasts and science news websites. I follow a couple of science communicators online who make <mark>cutting-edge research</mark> accessible without oversimplifying it. Documentaries are another great source — I find the visual format works well for complex topics. I think informal, self-directed learning like this can sometimes be more effective than classroom instruction because you're genuinely motivated to understand.</p></div></details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MEMORY ─────────────────────────────────────────────────────── -->
+  <div class="topic-section" id="memory">
+    <div class="topic-header">
+      <div class="topic-icon">🧠</div>
+      <div>
+        <h2>Memory</h2>
+        <p>10 questions · Key vocabulary + Band 7 model answers</p>
+      </div>
+    </div>
+    <div class="topic-body">
+      <div class="vocab-section">
+        <div class="section-label">Key Vocabulary &amp; Collocations</div>
+        <div class="vocab-grid">
+          <span class="vocab-tag">slip one's mind</span>
+          <span class="vocab-tag">jog one's memory</span>
+          <span class="vocab-tag">memorise by heart</span>
+          <span class="vocab-tag">retain information</span>
+          <span class="vocab-tag">short-term / long-term memory</span>
+          <span class="vocab-tag">vivid memory</span>
+          <span class="vocab-tag">rely on</span>
+          <span class="vocab-tag">mental note</span>
+          <span class="vocab-tag">absentminded</span>
+          <span class="vocab-tag">mnemonic device</span>
+          <span class="vocab-tag">fade from memory</span>
+          <span class="vocab-tag">have a good/poor memory</span>
+        </div>
+      </div>
+      <div class="qa-section">
+        <div class="section-label">Questions &amp; Band 7 Model Answers</div>
+        <div class="expand-bar"><button class="expand-btn" onclick="toggleAll('memory')">Expand all</button></div>
+
+        <details><summary><span class="q-num">1</span><span class="q-text">Do you need to remember things often?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">All the time, really. Between work commitments, appointments, and everyday tasks, there's a constant stream of things to keep track of. I make a lot of <mark>mental notes</mark> throughout the day, though I've learned not to <mark>rely on</mark> those alone — I back them up with reminders on my phone. The older I get, the more I appreciate a good system for remembering things.</p></div></details>
+
+        <details><summary><span class="q-num">2</span><span class="q-text">Are you good at memorising things?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">It depends on the type of thing, honestly. I <mark>have a good memory</mark> for conversations, faces, and things I've personally experienced, but I struggle to <mark>retain information</mark> like numbers, dates, or abstract facts unless I attach them to something meaningful. I use <mark>mnemonic devices</mark> quite a lot when studying — acronyms and associations — and those help considerably.</p></div></details>
+
+        <details><summary><span class="q-num">3</span><span class="q-text">Have you ever forgotten something important?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, embarrassingly so. I once forgot a close friend's birthday entirely — it just completely <mark>slipped my mind</mark> despite knowing it was coming up. I felt terrible about it afterwards. That experience actually made me start using phone reminders for important dates, which I've relied on ever since. It's a simple fix, but it's saved me from making that kind of mistake again.</p></div></details>
+
+        <details><summary><span class="q-num">4</span><span class="q-text">Why do some people have good memories while others just don't?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I think it's a combination of genetics, lifestyle, and habits. Sleep, exercise, and a healthy diet are known to significantly affect how well the brain <mark>retains information</mark>. Beyond that, people who actively engage with material — discussing it, writing it down, teaching it to others — tend to remember it far better. Stress is also a major factor; chronic anxiety can seriously impair <mark>short-term memory</mark>.</p></div></details>
+
+        <details><summary><span class="q-num">5</span><span class="q-text">Why do more people rely on cell phones to memorise things?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Simply because it's more reliable and convenient than human memory. Phones don't forget, don't get tired, and don't get stressed — they just store and retrieve information perfectly. I think it's a rational adaptation, really. The concern, though, is that if we completely <mark>rely on</mark> external devices, our natural capacity to <mark>retain information</mark> may gradually weaken from lack of use. It's a trade-off worth thinking about.</p></div></details>
+
+        <details><summary><span class="q-num">6</span><span class="q-text">What do you need to remember in your daily life?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">All kinds of things — meetings, deadlines, what I need to buy at the supermarket, people's names when I'm introduced to them. The last one is the hardest for me, honestly. I sometimes try to <mark>jog my memory</mark> by associating a new name with something visual or a word it rhymes with. I also have to remember passwords, which has become absurdly complicated in the digital age.</p></div></details>
+
+        <details><summary><span class="q-num">7</span><span class="q-text">How do you remember important things?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">A mix of digital reminders and physical notes, mainly. I write important things in a planner for work and use alarm reminders on my phone for time-sensitive tasks. For studying, I use repetition and <mark>mnemonic devices</mark> to help material stick. I've found that explaining something to another person is one of the best ways to make sure you've truly understood and memorised it.</p></div></details>
+
+        <details><summary><span class="q-num">8</span><span class="q-text">Do you think it is easy to remember people's names?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Not for me, no — it's actually one of my biggest weaknesses. I can have a whole conversation with someone and their name will have <mark>faded from memory</mark> within minutes. I've read that repeating a name immediately after hearing it and using it a few times in conversation helps considerably, but I still find it a genuine challenge. I think names are inherently arbitrary, which makes them harder to attach to anything meaningful.</p></div></details>
+
+        <details><summary><span class="q-num">9</span><span class="q-text">Do you remember things easily when you're studying or working?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">When I'm well-rested and focused, yes — things tend to stick fairly well. But if I'm tired or distracted, information seems to go in one ear and out the other, as they say. I've noticed that <mark>short-term memory</mark> in particular suffers when I'm stressed. Taking regular breaks and sleeping enough are probably the two most effective things I do to support my ability to <mark>retain information</mark>.</p></div></details>
+
+        <details><summary><span class="q-num">10</span><span class="q-text">Would you like to have a better memory?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Absolutely — who wouldn't? I'd especially love a sharper <mark>long-term memory</mark> for details from books and articles I've read. It's frustrating to finish a great book and find that a year later you can barely recall the key points. I think I'd also be much more confident socially if I could reliably remember names and personal details about people I've met. It would make a real difference in both my professional and personal life.</p></div></details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DREAM & AMBITION ───────────────────────────────────────────── -->
+  <div class="topic-section" id="dream">
+    <div class="topic-header">
+      <div class="topic-icon">🌟</div>
+      <div>
+        <h2>Dream &amp; Ambition</h2>
+        <p>7 questions · Key vocabulary + Band 7 model answers</p>
+      </div>
+    </div>
+    <div class="topic-body">
+      <div class="vocab-section">
+        <div class="section-label">Key Vocabulary &amp; Collocations</div>
+        <div class="vocab-grid">
+          <span class="vocab-tag">pursue one's dream</span>
+          <span class="vocab-tag">harbour ambitions</span>
+          <span class="vocab-tag">driven and motivated</span>
+          <span class="vocab-tag">set one's sights on</span>
+          <span class="vocab-tag">childhood dream</span>
+          <span class="vocab-tag">aspire to</span>
+          <span class="vocab-tag">turn one's dream into reality</span>
+          <span class="vocab-tag">stepping stone</span>
+          <span class="vocab-tag">fulfil one's potential</span>
+          <span class="vocab-tag">career path</span>
+          <span class="vocab-tag">realistic goal</span>
+          <span class="vocab-tag">give up on a dream</span>
+        </div>
+      </div>
+      <div class="qa-section">
+        <div class="section-label">Questions &amp; Band 7 Model Answers</div>
+        <div class="expand-bar"><button class="expand-btn" onclick="toggleAll('dream')">Expand all</button></div>
+
+        <details><summary><span class="q-num">1</span><span class="q-text">What was your childhood dream?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">My <mark>childhood dream</mark> was to become an astronaut, which I suspect is pretty common among children who grew up watching space documentaries. I was utterly captivated by the idea of exploring the universe. That dream faded as I got older and realised just how selective and demanding the process is, but I still <mark>harbour</mark> a deep admiration for people who do that work.</p></div></details>
+
+        <details><summary><span class="q-num">2</span><span class="q-text">Are you the kind of person who sticks to dreams?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I'd say I'm somewhere in the middle. I'm quite <mark>driven and motivated</mark> when something truly matters to me, and I don't <mark>give up on a dream</mark> easily once I've committed. But I also know when to adapt — if circumstances change or a goal becomes genuinely unrealistic, I'd rather redirect my energy than persist for the sake of stubbornness. I think flexibility and determination need to coexist.</p></div></details>
+
+        <details><summary><span class="q-num">3</span><span class="q-text">What is your dream job?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Ideally, I'd love to do work that combines creativity with real-world impact — perhaps in education or content creation. I <mark>aspire to</mark> a role where I can see the direct difference my efforts make in people's lives, rather than feeling like a small cog in a large machine. I think the most fulfilling work is when you feel genuinely invested in the purpose behind what you do.</p></div></details>
+
+        <details><summary><span class="q-num">4</span><span class="q-text">Do you think you are an ambitious person?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, I think I am — though perhaps not in the conventional sense of climbing corporate ladders. I'm ambitious in wanting to continuously grow, learn, and <mark>fulfil my potential</mark> in whatever I pursue. I set <mark>realistic goals</mark> and work steadily toward them rather than chasing status or recognition. I think there's a quieter kind of ambition that doesn't always get recognised but is just as powerful.</p></div></details>
+
+        <details><summary><span class="q-num">5</span><span class="q-text">What was your dream job when you were young?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">I went through several phases — doctor, architect, and at one point a professional footballer, which was probably always a fantasy. Each of those <mark>childhood dreams</mark> reflected what I was exposed to and interested in at that age. Looking back, they were less about the specific job and more about wanting to do something meaningful and admirable. That core desire has actually stayed with me.</p></div></details>
+
+        <details><summary><span class="q-num">6</span><span class="q-text">Have you changed your mind on your dream job?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Many times, yes. My idea of a dream <mark>career path</mark> has shifted considerably as I've gained more experience and self-awareness. I used to think prestige was the most important factor, but now I value autonomy, meaning, and work-life balance much more. I don't think changing your mind is a weakness — it means you're learning more about yourself and what actually makes you happy.</p></div></details>
+
+        <details><summary><span class="q-num">7</span><span class="q-text">Do you have any dreams or hopes for your life?</span><span class="chevron">▾</span></summary><div class="answer-body"><div class="band-badge">Band 7</div><p class="answer-text">Yes, definitely. On a personal level, I hope to build a life that's genuinely fulfilling rather than just outwardly successful. Professionally, I <mark>aspire to</mark> do work that makes a positive difference, however modest. I also hope to travel widely, maintain close relationships, and keep growing as a person. I try to treat each step I take as a <mark>stepping stone</mark> toward a bigger picture rather than an end in itself.</p></div></details>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /wrapper -->
+
+<footer>IELTS Speaking Part 1 Study Guide · Q2 2026 Forecast Topics · For classroom and self-study use</footer>
+
+<script>
+  function toggleAll(topicId) {
+    const section = document.getElementById(topicId);
+    const details = section.querySelectorAll('details');
+    const btn = section.querySelector('.expand-btn');
+    const anyOpen = [...details].some(d => d.open);
+    details.forEach(d => d.open = !anyOpen);
+    btn.textContent = anyOpen ? 'Expand all' : 'Collapse all';
+  }
+
+  // Nav active state on scroll
+  const sections = document.querySelectorAll('.topic-section');
+  const navLinks = document.querySelectorAll('nav a[href^="#"]');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const link = document.querySelector(`nav a[href="#${e.target.id}"]`);
+        if (link) link.classList.add('active');
+      }
+    });
+  }, { threshold: 0.3 });
+  sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
